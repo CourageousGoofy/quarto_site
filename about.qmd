@@ -20,7 +20,7 @@ Each strategy page has three tabs:
 ## Notes on the numbers
 
 - **No look-ahead:** a position decided at the close of day *t* earns the return from *t* to *t + 1*.
-- **Costs:** gold and bitcoin results are shown **before** transaction costs. Global Equity Rotation and Value-Growth Rotation results are **net** of trading and short-borrow costs.
+- **Costs:** gold and bitcoin results are shown **before** transaction costs. Global Equity Rotation results are **net** of trading costs and of short financing at the fed funds rate plus 1.5% a year. Value-Growth Rotation results are **net** of trading and short-borrow costs.
 - **Cash:** when the gold or bitcoin strategy is flat, its cash earns the overnight fed funds rate (rate × days held / 365).
 - **Simulated results:** backtests are hypothetical and were produced with the benefit of hindsight. Live results can differ because of costs, slippage, data revisions and model changes.
 
