@@ -1,5 +1,4 @@
 date,price,trend_slow,trend_fast,fast_mode,regime,position,trade
-2026-11-30,3626.53,4289.33,4059.12,1,neutral,0,0
 2026-12-01,3607.34,4284.5,4046.64,1,neutral,0,0
 2026-12-02,3658.29,4279.79,4034.3,1,neutral,0,0
 2026-12-03,3734.11,4276.23,4024.57,1,neutral,0,0
@@ -19,3 +18,4 @@ date,price,trend_slow,trend_fast,fast_mode,regime,position,trade
 2026-12-23,3625.2,4198.73,3889.05,1,neutral,0,0
 2026-12-24,3639.41,4192.34,3880.07,1,neutral,0,0
 2026-12-25,3639.41,4185.72,3871.71,1,neutral,0,0
+2026-12-28,3591.03,4178.89,3862.57,1,neutral,0,0
